@@ -2,10 +2,10 @@ import streamlit as st
 from utils import needs_real_time_data, google_search, get_gemini_response
 
 
-st.set_page_config(page_title="Gemini Real-Time Chatbot", layout="wide")
+st.set_page_config(page_title="Real-Time Chatbot", layout="wide")
 
 
-st.title("Gemini AI Chatbot with Memory + Real-Time Search")
+st.title("AI Chatbot with Memory + Real-Time Search")
 
 
 if "history" not in st.session_state:
